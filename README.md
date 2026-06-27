@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛒 KiranaAI — AI-Powered Inventory Management System
 
 > Final Year College Project | AI + Web Development
@@ -267,3 +268,6 @@ After running `python seed_data.py`:
 ---
 
 *Made with ❤️ for Final Year College Project*
+=======
+# Kirana-AI
+>>>>>>> 96beac8049981761351dafc07aafc554a29c0859
